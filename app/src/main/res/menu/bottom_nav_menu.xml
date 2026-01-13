@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_wallets"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Ví" />
+    <item
+        android:id="@+id/nav_transactions"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="Giao dịch" />
+    <item
+        android:id="@+id/nav_categories"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Danh mục" />
+    <item
+        android:id="@+id/nav_reports"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Thống kê" />
+</menu>
